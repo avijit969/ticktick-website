@@ -68,7 +68,7 @@ export const ScreensShowcase = () => {
                                 transition={{ duration: 0.8 }}
                                 className="flex-1 w-full"
                             >
-                                <div className="relative aspect-video rounded-2xl overflow-hidden border border-white/10 shadow-2xl bg-gradient-to-br from-gray-900 to-black p-8 group">
+                                <div className="relative aspect-video rounded-2xl overflow-hidden border border-white/10 shadow-2xl bg-linear-to-br from-gray-900 to-black p-8 group">
                                     <div className="absolute inset-0 bg-indigo-500/5 group-hover:bg-indigo-500/10 transition-colors duration-500" />
 
                                     {/* Abstract UI Elements based on screen type */}

@@ -66,13 +66,13 @@ export const Hero = () => {
                     className="relative hidden lg:block"
                 >
                     {/* Mockup Container */}
-                    <div className="relative z-10 bg-gray-900 border border-white/10 rounded-[2rem] p-4 shadow-2xl shadow-indigo-500/20 transform rotate-y-12">
-                        <div className="absolute inset-0 bg-gradient-to-br from-indigo-500/10 to-purple-500/10 rounded-[2rem]" />
-                        <div className="bg-black rounded-2xl overflow-hidden aspect-[9/19] relative">
+                    <div className="relative z-10 bg-gray-900 border border-white/10 rounded-4xl p-4 shadow-2xl shadow-indigo-500/20 transform rotate-y-12">
+                        <div className="absolute inset-0 bg-linear-to-br from-indigo-500/10 to-purple-500/10 rounded-4xl" />
+                        <div className="bg-black rounded-2xl overflow-hidden aspect-9/19 relative">
                             {/* Header Fake */}
                             <div className="h-14 bg-gray-900/50 flex items-center justify-between px-4 border-b border-white/5">
                                 <div className="w-20 h-4 bg-white/10 rounded-full" />
-                                <div className="w-8 h-8 rounded-full bg-gradient-to-tr from-indigo-500 to-purple-500" />
+                                <div className="w-8 h-8 rounded-full bg-linear-to-tr from-indigo-500 to-purple-500" />
                             </div>
 
                             {/* Body Content Mock */}
