@@ -1,0 +1,15 @@
+[
+    {
+        "relation": [
+            "delegate_permission/common.handle_all_urls"
+        ],
+        "target": {
+            "namespace": "android_app",
+            "package_name": "com.abhijit969.TickTick",
+            "sha256_cert_fingerprints": [
+                "C6:B1:35:FA:19:55:D3:C5:A0:98:93:66:2A:FB:73:EA:41:C4:C1:1E:88:4C:CE:0C:A4:3F:9D:E4:C7:92:C3:C2",
+                "C6:B1:35:FA:19:55:D3:C5:A0:98:93:66:2A:FB:73:EA:41:C4:C1:1E:88:4C:CE:0C:A4:3F:9D:E4:C7:92:C3:C2"
+            ]
+        }
+    }
+]
